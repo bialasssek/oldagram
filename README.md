@@ -17,3 +17,5 @@ The Fullstack Developer Path aims to teach you everything you need to become a J
 - [Become a Scrimba Pro member](https://scrimba.com/pricing)
 
 Happy Coding!
+
+<img width="686" height="1030" alt="Screenshot 2025-08-30 at 17 40 54" src="https://github.com/user-attachments/assets/46a2a29f-1758-47bb-b0e1-7dc22eee9c74" />
