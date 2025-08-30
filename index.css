@@ -1,0 +1,91 @@
+html,
+body,
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: "Source Sans 3", sans-serif;
+}
+img {
+	height: auto;
+}
+
+main {
+	display: flex;
+	justify-content: center;
+	flex-direction: column;
+	gap: 50px;
+	background-color: #ededed;
+}
+.post {
+	background-color: #fff;
+}
+.header-flex-wrapper {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+header {
+	padding: 16px;
+	border-bottom: 1px solid #c6c6c6;
+}
+
+.img-logo {
+	width: 127px;
+}
+.img-avatar,
+.img-author-avatar {
+	width: 34px;
+	height: 34px;
+	border-radius: 50%;
+}
+
+.about-author {
+	padding: 16px;
+	color: #000;
+}
+
+.about-author-flex {
+	display: flex;
+	align-items: center;
+	gap: 7px;
+}
+
+.author-name,
+.post-likes,
+.comment-author {
+	font-size: 0.8125rem;
+	font-weight: 700;
+}
+.location,
+.post-comment {
+	font-size: 0.75rem;
+}
+.img-post {
+	width: 100%;
+	display: block;
+}
+
+.post-info {
+	padding: 20px 16px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: 12px;
+}
+
+.post-interaction-flex {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+}
+
+.img-post-interaction {
+	width: 23px;
+	cursor: pointer;
+}
+.img-post-interaction:active,
+.img-post-interaction:hover {
+	opacity: 0.4;
+}
